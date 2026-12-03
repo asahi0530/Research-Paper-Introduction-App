@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "paper-daily",
+  "main": "worker/cloudflare.js",
+  "compatibility_date": "2026-12-03",
+  "workers_dev": true,
+  "preview_urls": false,
+  "keep_vars": true,
+  "build": { "command": "node scripts/build.mjs" },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "paper-daily", "migrations_dir": "drizzle" }
+  ],
+  "r2_buckets": [ { "binding": "BUCKET" } ]
+}
